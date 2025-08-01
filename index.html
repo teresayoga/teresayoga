@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teresa Barbadillo - Clases de Yoga en Chamberí, Madrid</title>
+
+    <link rel="icon" href="https://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Letter-T-icon.png" type="image/png">
+    <meta name="description" content="Clases personalizadas de yoga a grupos reducidos en Chamberí, Madrid. Conoce mi método y horarios.">
+    <style>
+        /* Estilos base */
+        :root {
+            --primary-color: #2f5aae;
+            --secondary-color: #195553;
+            --light-bg: #f7f8ff;
+            --text-color: #272626;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --border-radius: 8px;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+        
+        /* Tipografía */
+        h1, h2, h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-top: 2rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        strong {
+            font-weight: 700;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            opacity: 0.8;
+        }
+        
+        /* Estructura */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--primary-color);
+            margin: 15px auto 0;
+        }
+        
+        /* Header */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+        
+        /* Menú de navegación */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 20px;
+        }
+        
+        nav ul li a {
+            padding: 5px 10px;
+            border-radius: var(--border-radius);
+        }
+        
+        nav ul li a:hover {
+            background-color: var(--light-bg);
+        }
+        
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+        }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://yogateresabarbadillo.es/wp-content/uploads/2022/01/IMG_20210811_091329220_HDR-scaled.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 150px 20px;
+            margin-top: 70px;
+        }
+        
+        .hero h1 {
+            color: var(--white);
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* Secciones */
+        .content-section {
+            background-color: var(--light-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Imágenes */
+        .profile-img {
+            max-width: 300px;
+            border-radius: var(--border-radius);
+            margin: 20px auto;
+            display: block;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Mapa */
+        .map-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            margin: 30px 0;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* Listas */
+        .info-list {
+            margin: 20px 0;
+        }
+        
+        .info-list li {
+            margin-bottom: 10px;
+            list-style-position: inside;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .footer-content a {
+            color: var(--white);
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            nav {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 80%;
+                height: calc(100vh - 70px);
+                background-color: var(--white);
+                transition: var(--transition);
+                box-shadow: var(--shadow);
+                z-index: 999;
+            }
+            
+            nav.active {
+                left: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                padding: 20px;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .hero {
+                padding: 100px 20px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .content-section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container container">
+            <div class="logo">Teresa Barbadillo</div>
+            <div class="menu-toggle">☰</div>
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mi</a></li>
+                    <li><a href="#clases">Las clases</a></li>
+                    <li><a href="#donde">Donde</a></li>
+                    <li><a href="#horarios">Horarios</a></li>
+                    <li><a href="#tarifas">Tarifas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Teresa Barbadillo</h1>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+      
+        <!-- Sobre mi -->
+        <section id="sobre-mi">
+            <div class="section-title">
+                <h2>Sobre mí</h2>
+            </div>
+            <div class="content-section">
+              <h3>FORMACIÓN</h3>
+	      <ul>
+		<li>Licenciada en Sociología</li>
+		<li>Certificado de Profesionalidad de Instrucción en Yoga, Universidad Politécnica de Madrid - INEF</li>
+		<li>Certificado de Profesora de Yoga para niños</li>
+		<li>Participación en el programa de reducción del Estrés basado en Mindfulness (MBSR)</li>
+		<li>Profesora certificada de Movimiento Somático</li>
+	      </ul>
+                <img src="https://yogateresabarbadillo.es/wp-content/uploads/2022/01/FOTO-Teresa-Barbadillo-1024x683.jpg" alt="Teresa Barbadillo" class="profile-img">
+                <h3>TRAYECTORIA EN YOGA</h3>
+                <p>El yoga me aporta calma, estabilidad, autoconocimiento, me centra. Creo que es una herramienta muy valiosa para la vida. Por estas mismas razones me gusta compartirlo. Entendiendo que cada uno vive su propio proceso y que las características corporales y mentales de cada persona son distintas y nuestras necesidades, circunstancias y motivaciones en la vida también.</p>
+                
+                <p>Asistí a mis primeras clases en 1997, iniciándome en la práctica de yoga Iyengar. Buscaba intensidad y exigencia. Deseaba alcanzar una gran flexibilidad que me posibilitara hacer posturas increíbles, como en las fotos, sin tener en cuenta las peculiaridades de mi estructura, intentando "encajar" mi cuerpo en la "postura perfecta". Mis referencias eran completamente externas y ajenas a mí. Mis metas, en muchos casos, inalcanzables.</p>
+                
+                <p>Con el paso del tiempo me iban surgiendo muchas dudas y contradicciones hasta sentir por mí misma que el objetivo principal del yoga no es alcanzar nada sino estar en ti. Esto conlleva una parte de aceptación, una nueva manera de mirarte, más abierta, más amable, menos exigente.</p>
+                
+                <p>Mi práctica comenzó a transformarse, adecuándose más a mi mundo y mi vida, teniendo en cuenta lo que siento. Más respetuosa con mi cuerpo, más desde dentro. Este viaje hacia uno mismo, teniendo en cuenta la propia manera de sentir (en lugar de ignorarla) es uno de los objetivos que quiero transmitir en las clases porque considero que sólo así se consigue el objetivo del yoga: la calma.</p>
+                
+                <p>La mayor parte de mi formación se la debo a Marta Mahou. He asistido durante muchos años a sus clases. En su estudio de yoga hice mis prácticas y después, allí, he sido profesora. Otros profesores: Montse Cob, Carola García, Lisa Petersen, Donna Farhi. Julio Gallego y Olga Jiménez. Todos me han aportado conocimiento y experiencias valiosas.</p>
+            </div>
+        </section>
+
+        <!-- Las clases -->
+        <section id="clases">
+            <div class="section-title">
+                <h2>Las clases</h2>
+            </div>
+            
+            <div class="content-section">
+                <p>Las clases son un tiempo para ti mismo, en las que abstraerte del ajetreo diario y dirigir la atención hacia dentro. Te permiten percibirte desde otro punto de vista.</p>
+                
+                <p>El objetivo principal es generar calma y una mayor presencia en el cuerpo, ya que a través de la práctica soltamos tensión, abrimos espacio y liberamos la respiración.</p>
+                
+                <p>Las clases consisten en práctica de asanas (o posturas). Muchos de ellos son movimientos sencillos fuera del catálogo de los asanas tradicionales. Llevando la atención al cuerpo, a las sensaciones y a la respiración. Exploramos la movilidad de nuestras articulaciones respetando sus límites. Al prestar atención al cuerpo y a la respiración momento a momento te entrenas para permanecer más tiempo en ti y en el presente.</p>
+                
+                <p>La flexibilidad, en principio, no es un objetivo. Habrá personas que como consecuencia de la práctica aumenten su flexibilidad, sin embargo, las personas muy flexibles pueden aprender a controlar tanta elasticidad y mejorar su estabilidad, protegiendo así sus articulaciones que, a la larga, pueden volverse inestables.</p>
+                
+                <p>Las pautas que ofrezco provienen de mi propia experiencia y de lo que he aprendido de mis profesores así como de mis conocimientos de anatomía para "entender" la estructura del alumno. Las indicaciones priorizan estabilidad, conexión y coherencia.<br>
+                Me gusta pensar que las clases son un lugar donde cada persona aprende por medio de la observación e indagación personal, guiado por mis sugerencias.</p>
+                
+                <p>La idea es que los alumnos sean protagonistas de su proceso y hallazgos, y en base a lo que sienten y aprenden de sí mismos, con el tiempo, vayan construyendo una práctica realista adaptada a su estructura.</p>
+            </div>
+        </section>
+
+        <!-- Donde -->
+        <section id="donde">
+            <div class="section-title">
+                <h2>Donde</h2>
+            </div>
+            
+            <div class="content-section">
+                <p class="text-center"><strong>C/ Bretón de los Herreros 61, 1ºD (Esquina Zurbano) – Chamberí – 28003 – Madrid</strong></p>
+                
+                <div class="info-list">
+                    <p class="text-center"><strong>Metro</strong><br>
+                    Gregorio Marañón (L7, L10)<br>
+                    Ríos Rosas (L1)<br>
+                    Nuevos Ministerios (L6, L8, L10 - Cercanías Renfe)<br>
+                    <strong>Aparcamiento Público:</strong><br>
+                    C/ Fernández de la Hoz, 78</p>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.123456789012!2d-3.694569!3d40.438131!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI2JzE3LjMiTiAzwrQ0JzE0LjUiVw!5e0!3m2!1ses!2ses!4v1234567890123!5m2!1ses!2ses" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horarios -->
+        <section id="horarios">
+            <div class="section-title">
+                <h2>Horarios</h2>
+            </div>
+
+
+
+            
+            <div class="content-section">
+
+
+
+	      <div style="width: 100%; display: flex; justify-content: center; align-items: center; padding: 20px 0;">
+		<table style="
+			      width: 100%;
+			      max-width: 800px;
+			      border-collapse: collapse;
+			      text-align: center;
+			      font-family: Arial, sans-serif;
+			      ">
+		  <thead>
+		    <tr style="background-color: #f0f0f0;">
+                      <th style="border: 1px solid #ccc; padding: 12px;">Hora</th>
+                      <th style="border: 1px solid #ccc; padding: 12px;">Martes</th>
+                      <th style="border: 1px solid #ccc; padding: 12px;">Miércoles</th>
+                      <th style="border: 1px solid #ccc; padding: 12px;">Jueves</th>
+                      <th style="border: 1px solid #ccc; padding: 12px;">Viernes</th>
+		    </tr>
+		  </thead>
+		  <tbody>
+		    <tr>
+                      <td style="border: 1px solid #ccc; padding: 10px;">14:15 – 15:30</td>
+                      <td style="border: 1px solid #ccc; padding: 10px; background-color: #d0f0d0;">Presencial</td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc; background-color: #d0f0d0;">Presencial</td>
+                      <td style="border: 1px solid #ccc;"></td>
+		    </tr>
+		    <tr>
+                      <td style="border: 1px solid #ccc; padding: 10px;">17:30 – 18:45</td>
+                      <td style="border: 1px solid #ccc; background-color: #d0f0d0;">Presencial</td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc;"></td>
+		    </tr>
+		    <tr>
+                      <td style="border: 1px solid #ccc; padding: 10px;">18:30 – 19:45</td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc; background-color: #d0f0d0;">Presencial</td>
+                      <td style="border: 1px solid #ccc;"></td>
+		    </tr>
+		    <tr>
+                      <td style="border: 1px solid #ccc; padding: 10px;">19:00 – 20:15</td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc; background-color: #d0f0d0;">Presencial</td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc; background-color: #d0d8f7;">Online</td>
+		    </tr>
+		    <tr>
+                      <td style="border: 1px solid #ccc; padding: 10px;">19:30 – 20:45</td>
+                      <td style="border: 1px solid #ccc; background-color: #d0f0d0;">Presencial</td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc;"></td>
+                      <td style="border: 1px solid #ccc;"></td>
+		    </tr>
+		  </tbody>
+		</table>
+	      </div>
+            </div>
+
+
+
+
+	    
+        </section>
+
+
+	<!-- Tarifas -->
+<section id="tarifas" style="padding: 40px 20px; font-family: Arial, sans-serif;">
+    <div class="section-title" style="text-align: center; margin-bottom: 30px;">
+        <h2 style="font-size: 2rem; color: #333;">Tarifas</h2>
+    </div>
+
+            <div class="content-section">
+        <table style="width: 100%; border-collapse: collapse; text-align: left;">
+            <tbody>
+                <tr>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc;"><strong>Una clase semanal</strong><br><small>12 clases trimestrales</small></td>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc; text-align: right;">62 € / mes</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc;"><strong>Clase extra</strong></td>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc; text-align: right;">15 €</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc;"><strong>Clase de prueba</strong></td>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc; text-align: right;">15,50 €</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc;"><strong>Clase suelta</strong><br><small>(condiciones especiales)</small></td>
+                    <td style="padding: 12px; border-bottom: 1px solid #ccc; text-align: right;">21 €</td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="padding: 12px; color: #666;">
+                        <strong>Clases particulares:</strong> consultar disponibilidad y precios.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+	    </div>
+
+</section>
+
+
+
+<!-- Contacto -->
+<section id="contacto" style="padding: 40px 20px; background-color: #fff; font-family: Arial, sans-serif;">
+    <div class="section-title" style="text-align: center; margin-bottom: 30px;">
+        <h2 style="font-size: 2rem; color: #333;">Contacto</h2>
+    </div>
+
+    <div class="content-section" style="max-width: 600px; margin: 0 auto; text-align: center; line-height: 1.6;">
+        <p style="font-size: 1.1rem; margin-bottom: 10px;"><strong>Teresa Barbadillo</strong></p>
+        <p style="margin-bottom: 10px;">
+            <a href="mailto:info@yogateresabarbadillo.es" style="color: #0066cc; text-decoration: none;">
+                info@yogateresabarbadillo.es
+            </a>
+        </p>
+        <p style="margin-bottom: 10px;">Teléfono: <a href="tel:+34656468879" style="color: #333; text-decoration: none;">656 46 88 79</a></p>
+        <p style="color: #555;">
+            C/ Bretón de los Herreros 61<br>
+            Escalera izquierda, 1º, Puerta D<br>
+            28003 - Madrid
+        </p>
+    </div>
+</section>
+
+	
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content container">
+            <p>© 2023 Teresa Barbadillo - Clases de Yoga en Chamberí, Madrid</p>
+            <p><a href="#inicio">Volver arriba</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Menú móvil
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelector('nav').classList.remove('active');
+            });
+        });
+        
+        // Smooth scrolling para los enlaces
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
